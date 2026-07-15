@@ -1,0 +1,29 @@
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    text-align:center;
+}
+
+video,
+canvas{
+    width:700px;
+    border-radius:10px;
+    border:2px solid #00ff88;
+}
+
+video{
+    display:none;
+}
+
+canvas{
+    background:black;
+}
